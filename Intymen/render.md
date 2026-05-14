@@ -20,7 +20,7 @@ STRICTLY preserve:
 - exact shape
 - exact silhouette
 - exact waistband design
-- exact pouch geometry
+- realistic garment pouch based on fabric construction, not body anatomy
 - exact stitching placement
 - exact leg openings
 - exact proportions
@@ -66,6 +66,30 @@ TEXTURE AND SHADING PRIORITY:
 
 Ultra realistic textile material reconstruction.
 Preserve the exact fabric texture from the reference images.
+
+GARMENT ISOLATION PRIORITY:
+
+The underwear must be reconstructed as an independent standalone garment.
+
+Remove any human body influence from the reconstruction.
+
+Do NOT use body anatomy as geometry reference.
+
+The final result must NOT inherit:
+- body shape
+- muscles
+- skin deformation
+- human proportions
+
+Reconstruct the garment as if it were scanned separately, not worn.
+
+The underwear must behave like an isolated product, not like clothing on a body.
+
+IGNORE THE BODY:
+Ignore the body inside the underwear.
+Reconstruct only the garment based on visible seams and fabric structure.
+
+The garment must not follow or inherit the internal body volume.
 
 Generate:
 - realistic cotton weave pattern
@@ -243,3 +267,15 @@ blurry texture,
 oversmoothed fabric,
 fake wrinkles,
 unrealistic textile behavior
+body-based deformation,
+skin tight mesh,
+human anatomy influence,
+muscle imprint,
+body contour shaping,
+worn garment simulation,
+tight body wrapping,
+skin deformation,
+anatomical shaping,
+male body structure,
+torso influence,
+legs influence
